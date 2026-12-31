@@ -1,33 +1,36 @@
-# 👋 Hey, I'm Himanshu Chauhan
+# 👨‍💻 Himanshu Chauhan
 
-### AI Engineer | Agentic AI Developer | Software Engineer
+### `AI ENGINEER` · `AGENTIC AI` · `SOFTWARE ENGINEERING`
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Systems;Exploring+Agentic+AI+%26+LLMs;Turning+Ideas+Into+Real+Products;Learning+Today.+Engineering+Tomorrow.)
+![Typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=I+Build+Intelligent+AI+Systems;I+Engineer+Autonomous+AI+Agents;I+Explore+LLMs+%26+Agentic+Workflows;I+Turn+Complex+Ideas+Into+Code.)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Himanshu404Chauhan-181717?style=for-the-badge&logo=github)](https://github.com/Himanshu404Chauhan)
+[![GitHub](https://img.shields.io/badge/GitHub-Himanshu404Chauhan-0D1117?style=for-the-badge&logo=github)](https://github.com/Himanshu404Chauhan)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/himanshu-chauhan-b84444418/)
 
 ---
 
-## 🧠 About Me
+## ◈ 01 — WHO AM I?
 
-I'm Himanshu, an AI Engineer passionate about building intelligent applications and exploring the intersection of Artificial Intelligence and Software Engineering.
+I'm **Himanshu Chauhan**, an AI Engineer interested in building intelligent software systems that solve real-world problems.
 
-I enjoy experimenting with LLMs, designing AI-powered workflows, and transforming ideas into practical applications.
+My engineering interests revolve around Agentic AI, Large Language Models, intelligent automation, and software development.
+
+I enjoy exploring how AI can move beyond simple conversations and become capable of reasoning, interacting with tools, and executing meaningful workflows.
 
 ```python
 class HimanshuChauhan:
 
     def __init__(self):
+        self.name = "Himanshu Chauhan"
         self.role = "AI Engineer"
-        self.interests = [
+        self.focus = [
             "Agentic AI",
             "Generative AI",
-            "LLM Applications",
-            "Software Engineering"
+            "LLM Engineering",
+            "Intelligent Automation"
         ]
 
-        self.stack = [
+        self.tools = [
             "Python",
             "LangChain",
             "LangGraph",
@@ -36,15 +39,18 @@ class HimanshuChauhan:
             "Streamlit"
         ]
 
-    def mission(self):
-        return "Build intelligent systems that solve real problems."
+    def philosophy(self):
+        return "Build things that matter."
+
+    def current_goal(self):
+        return "Engineer intelligent, useful AI systems."
 ```
 
 ---
 
-## ⚡ Tech Stack
+## ◈ 02 — TECHNICAL ARSENAL
 
-### Languages & Development
+### Programming & Development
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -56,80 +62,109 @@ class HimanshuChauhan:
 ![LangGraph](https://img.shields.io/badge/LangGraph-282828?style=for-the-badge)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
 
-### Tools
+### Developer Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
+## ◈ 03 — FEATURED PROJECTS
 
-### 01. TASKNEX | AI-Powered Task Intelligence
+### 🚀 TASKNEX
+**AI-Powered Task Intelligence System**
 
-**Turning natural language into intelligent database operations.**
+*Natural language meets intelligent database operations.*
 
-An AI-powered task management application designed to interpret natural language instructions and translate them into database operations.
+An AI-powered task management application designed to translate natural language instructions into structured database operations through an agentic workflow.
 
-**Key Features**
-- Natural language-driven task interaction.
-- AI agent workflow orchestration.
-- Database interaction through intelligent workflows.
+**Core Engineering Concepts**
+
+- Natural language task interpretation.
+- AI agent orchestration.
+- Database interaction.
 - Structured task management.
+- LLM-powered workflows.
 
-**Tech Stack:** Python · LangChain · LangGraph · Groq · SQL · Streamlit
+**Built With:** Python · LangChain · LangGraph · Groq · SQL · Streamlit
 
 ---
 
-### 02. SUPERBOT | Intelligent Conversational AI
+### 🤖 SUPERBOT
+**Intelligent Conversational AI Assistant**
 
-**More than a chatbot. An intelligent conversational experience.**
+*Making conversations more intelligent and context-aware.*
 
-An AI-powered conversational assistant combining LLM capabilities with web search, conversational memory, and streaming responses.
+An AI conversational assistant integrating language models, web search, conversational memory, and streaming responses.
 
-**Key Features**
-- Context-aware conversations.
+**Core Engineering Concepts**
+
+- Context-aware AI conversations.
 - Web search integration.
 - Conversational memory.
-- Streaming AI responses.
+- Streaming LLM responses.
+- AI application development.
 
-**Tech Stack:** Python · LangChain · LangGraph · Groq · Serper · Streamlit
-
----
-
-## 📊 GitHub Analytics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Himanshu404Chauhan&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Himanshu404Chauhan&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Himanshu404Chauhan&theme=tokyonight&hide_border=true)
+**Built With:** Python · LangChain · LangGraph · Groq · Serper · Streamlit
 
 ---
 
-## 🎯 Current Focus
+## ◈ 04 — GITHUB ANALYTICS
 
-- Building smarter AI agents and autonomous workflows.
-- Exploring LLM architecture and orchestration.
-- Improving problem-solving and software design.
-- Creating practical AI products.
-- Learning and growing as a software engineer.
+### 📊 My GitHub Performance
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Himanshu404Chauhan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true)
+
+### 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Himanshu404Chauhan&layout=donut-vertical&theme=tokyonight&hide_border=true&langs_count=8)
+
+### 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Himanshu404Chauhan&theme=tokyonight&hide_border=true)
+
+### 📈 Contribution Activity
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Himanshu404Chauhan&theme=tokyo-night&hide_border=true&area=true)
 
 ---
 
-## 🤝 Let's Connect
+## ◈ 05 — ENGINEERING MINDSET
 
-I'm always open to connecting with developers, AI enthusiasts, and engineers who love building interesting things.
+```text
+01. Understand the problem.
+02. Design the solution.
+03. Engineer the architecture.
+04. Build and experiment.
+05. Test, debug and improve.
+06. Ship something meaningful.
+```
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/himanshu-chauhan-b84444418/)
+### Currently Exploring
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow_My_Journey-181717?style=for-the-badge&logo=github)](https://github.com/Himanshu404Chauhan)
+- Agentic AI and autonomous workflows.
+- LLM orchestration and reasoning.
+- Intelligent tool-using agents.
+- Better software architecture.
+- Building practical AI-powered products.
 
 ---
 
-### ⚡ Think. Build. Break. Learn. Repeat.
+## ◈ 06 — LET'S CONNECT
 
-*Engineering intelligence, one project at a time.*
+I'm always interested in exchanging ideas, learning from engineers, and collaborating on interesting technology.
 
-![Profile Views](https://komarev.com/ghpvc/?username=Himanshu404Chauhan&color=blueviolet&style=flat-square&label=PROFILE+VIEWS)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/himanshu-chauhan-b84444418/)
+
+[![GitHub](https://img.shields.io/badge/GITHUB-EXPLORE_MY_WORK-181717?style=for-the-badge&logo=github)](https://github.com/Himanshu404Chauhan)
+
+---
+
+### `> THINK. ENGINEER. INNOVATE. REPEAT.`
+
+*Building intelligent systems, one experiment at a time.*
+
+![Profile Views](https://komarev.com/ghpvc/?username=Himanshu404Chauhan&color=00F7FF&style=for-the-badge&label=PROFILE+VIEWS)
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer)
