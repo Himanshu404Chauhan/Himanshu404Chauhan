@@ -119,27 +119,6 @@ An AI-powered task management assistant that interprets natural language instruc
 
 ---
 
-### ⚡ TASKNEX
-**AI-Powered Task Intelligence System**
-
-*Natural language meets intelligent database operations.*
-
-An AI-powered task management application designed to translate natural language instructions into structured database operations through an agentic workflow.
-
-**Core Engineering Concepts**
-
-- Natural language task interpretation.
-- AI agent orchestration.
-- Database interaction.
-- Structured task management.
-- LLM-powered workflows.
-
-**Built With:** Python · LangChain · LangGraph · Groq · SQL · Streamlit
-
-**Repository:** Repository link not provided yet.
-
----
-
 ### 🌐 SUPERBOT
 **Intelligent Conversational AI Assistant**
 
