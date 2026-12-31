@@ -1,8 +1,7 @@
 # 👨‍💻 Himanshu Chauhan
-
 ### `AI ENGINEER` · `AGENTIC AI` · `SOFTWARE ENGINEERING`
 
-![Typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=I+Build+Intelligent+AI+Systems;I+Engineer+Autonomous+AI+Agents;I+Explore+LLMs+%26+Agentic+Workflows;I+Turn+Complex+Ideas+Into+Code.)
+![Typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Building+Intelligent+AI+Systems;Engineering+Autonomous+AI+Agents;Exploring+LLMs+%26+Agentic+Workflows;Turning+Ideas+Into+Real+Applications.)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Himanshu404Chauhan-0D1117?style=for-the-badge&logo=github)](https://github.com/Himanshu404Chauhan)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/himanshu-chauhan-b84444418/)
@@ -11,30 +10,32 @@
 
 ## ◈ 01 — WHO AM I?
 
-I'm **Himanshu Chauhan**, an AI Engineer interested in building intelligent software systems that solve real-world problems.
+I'm **Himanshu Chauhan**, an AI Engineer passionate about building intelligent software systems that solve real-world problems.
 
-My engineering interests revolve around Agentic AI, Large Language Models, intelligent automation, and software development.
+My primary interests include **Agentic AI, Generative AI, Large Language Models, AI Agents, and Intelligent Automation.**
 
-I enjoy exploring how AI can move beyond simple conversations and become capable of reasoning, interacting with tools, and executing meaningful workflows.
+I enjoy building AI applications that go beyond simple conversations by integrating reasoning, tools, memory, database interactions, and autonomous workflows.
 
 ```python
 class HimanshuChauhan:
 
     def __init__(self):
-        self.name = "Himanshu Chauhan"
         self.role = "AI Engineer"
-        self.focus = [
+
+        self.interests = [
             "Agentic AI",
             "Generative AI",
             "LLM Engineering",
-            "Intelligent Automation"
+            "AI Automation",
+            "Software Development"
         ]
 
-        self.tools = [
+        self.technologies = [
             "Python",
             "LangChain",
             "LangGraph",
             "Groq",
+            "Google Gemini",
             "SQL",
             "Streamlit"
         ]
@@ -42,8 +43,8 @@ class HimanshuChauhan:
     def philosophy(self):
         return "Build things that matter."
 
-    def current_goal(self):
-        return "Engineer intelligent, useful AI systems."
+    def goal(self):
+        return "Engineer intelligent AI systems."
 ```
 
 ---
@@ -61,18 +62,64 @@ class HimanshuChauhan:
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
 ![LangGraph](https://img.shields.io/badge/LangGraph-282828?style=for-the-badge)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge)
 
-### Developer Tools
+### Databases & Tools
 
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## ◈ 03 — FEATURED PROJECTS
 
-### 🚀 TASKNEX
+### 📚 DOCUMIND AI
+**Agentic RAG-Powered PDF Intelligence Assistant**
+
+*Transforming static documents into intelligent conversational knowledge bases.*
+
+An AI-powered document assistant that allows users to upload multiple PDF documents and interact with their content through natural language.
+
+**Core Engineering Concepts**
+
+- Retrieval-Augmented Generation (RAG).
+- PDF document ingestion and processing.
+- Semantic search using vector embeddings.
+- Agentic retrieval with LangChain and LangGraph.
+- Context-aware question answering.
+
+**Built With:** Python · Streamlit · LangChain · LangGraph · Google Gemini Embeddings · Groq
+
+**Repository:** [DOCUMIND AI](REPLACE_WITH_DOCUMIND_REPOSITORY_URL)
+
+---
+
+### 🤖 TASKBOT AI
+**AI-Powered Conversational Task Management Agent**
+
+*Manage tasks through natural language and intelligent database operations.*
+
+An AI-powered task management assistant that interprets natural language instructions and performs CRUD operations on a SQLite database using SQL database tools.
+
+**Core Engineering Concepts**
+
+- Natural language task management.
+- AI agent orchestration.
+- SQL query generation and execution.
+- Database CRUD operations.
+- Structured task management.
+- LangGraph checkpointing.
+
+**Built With:** Python · Streamlit · LangChain · LangGraph · Groq · SQLite · SQL
+
+**Repository:** [TASKBOT AI](REPLACE_WITH_TASKBOT_REPOSITORY_URL)
+
+---
+
+### ⚡ TASKNEX
 **AI-Powered Task Intelligence System**
 
 *Natural language meets intelligent database operations.*
@@ -89,9 +136,11 @@ An AI-powered task management application designed to translate natural language
 
 **Built With:** Python · LangChain · LangGraph · Groq · SQL · Streamlit
 
+**Repository:** [TASKNEX](REPLACE_WITH_TASKNEX_REPOSITORY_URL)
+
 ---
 
-### 🤖 SUPERBOT
+### 🌐 SUPERBOT
 **Intelligent Conversational AI Assistant**
 
 *Making conversations more intelligent and context-aware.*
@@ -108,11 +157,26 @@ An AI conversational assistant integrating language models, web search, conversa
 
 **Built With:** Python · LangChain · LangGraph · Groq · Serper · Streamlit
 
+**Repository:** [SUPERBOT](REPLACE_WITH_SUPERBOT_REPOSITORY_URL)
+
 ---
 
-## ◈ 04 — GITHUB ANALYTICS
+## ◈ 04 — CORE AREAS OF INTEREST
 
-### 📊 My GitHub Performance
+| Area | Focus |
+|---|---|
+| Agentic AI | Tool-using and autonomous agents |
+| Generative AI | LLM-powered applications |
+| RAG Systems | Document retrieval and contextual generation |
+| LLM Engineering | Model integration and orchestration |
+| AI Automation | Intelligent workflow execution |
+| Database Integration | SQL-powered AI applications |
+
+---
+
+## ◈ 05 — GITHUB ANALYTICS
+
+### 📊 GitHub Performance
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Himanshu404Chauhan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true)
 
@@ -130,7 +194,7 @@ An AI conversational assistant integrating language models, web search, conversa
 
 ---
 
-## ◈ 05 — ENGINEERING MINDSET
+## ◈ 06 — ENGINEERING MINDSET
 
 ```text
 01. Understand the problem.
@@ -143,17 +207,18 @@ An AI conversational assistant integrating language models, web search, conversa
 
 ### Currently Exploring
 
-- Agentic AI and autonomous workflows.
-- LLM orchestration and reasoning.
-- Intelligent tool-using agents.
-- Better software architecture.
-- Building practical AI-powered products.
+- Advanced Agentic AI architectures.
+- Multi-agent systems and autonomous workflows.
+- RAG optimization and vector databases.
+- LLM orchestration and tool calling.
+- Production-ready AI applications.
+- Intelligent automation systems.
 
 ---
 
-## ◈ 06 — LET'S CONNECT
+## ◈ 07 — LET'S CONNECT
 
-I'm always interested in exchanging ideas, learning from engineers, and collaborating on interesting technology.
+Always interested in learning, exploring new technologies, exchanging ideas, and collaborating on meaningful projects.
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/himanshu-chauhan-b84444418/)
 
