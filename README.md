@@ -93,7 +93,7 @@ An AI-powered document assistant that allows users to upload multiple PDF docume
 
 **Built With:** Python · Streamlit · LangChain · LangGraph · Google Gemini Embeddings · Groq
 
-**Repository:** [DOCUMIND AI](REPLACE_WITH_DOCUMIND_REPOSITORY_URL)
+**Repository:** [🔗 DOCUMIND AI](https://github.com/Himanshu404Chauhan/DOCUMIND-AI)
 
 ---
 
@@ -115,7 +115,7 @@ An AI-powered task management assistant that interprets natural language instruc
 
 **Built With:** Python · Streamlit · LangChain · LangGraph · Groq · SQLite · SQL
 
-**Repository:** [TASKBOT AI](REPLACE_WITH_TASKBOT_REPOSITORY_URL)
+**Repository:** [🔗 TASKBOT AI](https://github.com/Himanshu404Chauhan/TaskBot-AI)
 
 ---
 
@@ -136,7 +136,7 @@ An AI-powered task management application designed to translate natural language
 
 **Built With:** Python · LangChain · LangGraph · Groq · SQL · Streamlit
 
-**Repository:** [TASKNEX](REPLACE_WITH_TASKNEX_REPOSITORY_URL)
+**Repository:** Repository link not provided yet.
 
 ---
 
@@ -157,7 +157,7 @@ An AI conversational assistant integrating language models, web search, conversa
 
 **Built With:** Python · LangChain · LangGraph · Groq · Serper · Streamlit
 
-**Repository:** [SUPERBOT](REPLACE_WITH_SUPERBOT_REPOSITORY_URL)
+**Repository:** [🔗 SUPERBOT AI](https://github.com/Himanshu404Chauhan/SUPERBOT-AI-Web-Search-Agent)
 
 ---
 
